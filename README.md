@@ -7,6 +7,12 @@ No training data or source code lives here.
 
 ## Changelog
 
+### 0.19
+- One week editor (Plan → Edit): per day what and how many minutes, + for a second session, with a live preview of the plan.
+- Change your time for a day and the plan re-weighs the whole week: a short slot gets intervals or a short strength session, the long run moves to the day with room.
+- Two (or three) sessions a day, as a one-off or in your usual week.
+- Every change (time, move, week) goes through one place, so they always add up. Done sessions count; missed key sessions are re-planned once, never crammed.
+
 ### 0.18
 - Illness in one tap: Skip → I'm ill (also under Change, and in Plan's ⋯ menu). The plan rests you until you tap I'm better; "Only a head cold" allows light sessions.
 - Quieter screens throughout: no date line or sentences on Today; strength logs the weight once per exercise with sets as a row of reps; Plan has one ⋯ menu, two weeks and a thin goal bar; Progress shows one word and an arrow, a form gauge, this week as dots and strength with arrows, with explanations behind ⓘ; Atelier drops its text under the painting; Settings is one line per setting with details in a sheet.
