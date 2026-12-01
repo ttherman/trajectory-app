@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.19",
-  "apk": "apk/trajectory-20.apk",
-  "notes": "Week planning, rebuilt: change your time and the plan picks what fits best. Two sessions a day. One week editor with a live preview."
+  "versionCode": 21,
+  "versionName": "0.20",
+  "apk": "apk/trajectory-21.apk",
+  "notes": "Swap a session for another kind (Change → Swap for…). Sessions you add now always appear."
 }

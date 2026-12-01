@@ -7,6 +7,11 @@ No training data or source code lives here.
 
 ## Changelog
 
+### 0.20
+- Swap for…: turn any coming session into strength, an easy, tempo or long session, or intervals. The rest of the week re-plans around your choice; "Plan's choice" undoes it.
+- Fixed: a session you add (+ Session, One more session, a free day in the week editor) now always appears, also when your week was already full or you'd missed a session. An added easy session uses the time you gave it.
+- On a low-readiness day a swap to a hard session waits; the session says so.
+
 ### 0.19
 - One week editor (Plan → Edit): per day what and how many minutes, + for a second session, with a live preview of the plan.
 - Change your time for a day and the plan re-weighs the whole week: a short slot gets intervals or a short strength session, the long run moves to the day with room.
