@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.20",
-  "apk": "apk/trajectory-21.apk",
-  "notes": "Swap a session for another kind (Change → Swap for…). Sessions you add now always appear."
+  "versionCode": 22,
+  "versionName": "0.21",
+  "apk": "apk/trajectory-22.apk",
+  "notes": "Adding a session works again. Add classes and sports (yoga, spin, swim, tennis …) with their duration; the plan works around them."
 }

@@ -7,6 +7,12 @@ No training data or source code lives here.
 
 ## Changelog
 
+### 0.21
+- Fixed: adding a session now always adds one. Before, the plan often moved the day's other session into the new slot, so nothing seemed to change.
+- "+ Add" under every day (today and later): let the plan pick, or choose a class (yoga, pilates, mobility, spin, HIIT, bootcamp, body pump, boxing, dance) or sport (swim, row, walk, hike, climbing, tennis, padel, football, ski, skating, other), with its duration.
+- The plan weighs what you add: a spin class or football is a hard day (the days around it stay easy), climbing counts like strength, yoga is recovery. Sessions it changes say "Adjusted around your …".
+- Classes and sports: change duration, move to another day, remove. The same list is in "I did something else".
+
 ### 0.20
 - Swap for…: turn any coming session into strength, an easy, tempo or long session, or intervals. The rest of the week re-plans around your choice; "Plan's choice" undoes it.
 - Fixed: a session you add (+ Session, One more session, a free day in the week editor) now always appears, also when your week was already full or you'd missed a session. An added easy session uses the time you gave it.
