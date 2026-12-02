@@ -7,6 +7,13 @@ No training data or source code lives here.
 
 ## Changelog
 
+### 0.22
+- Atelier: each of the four works has its own form, in every style.
+  - Studie (a session): the session's own gestures, as before.
+  - Blatt (a week) as a score of seven days: Bauhaus shapes on a staff, a Sumi-e bamboo stalk with a node a day and leaves for each session, a Cubist still life on a table.
+  - Tafel (a month) as a calendar: an Albers-like weaving, a raked stone garden, a papier collé of day tiles.
+  - Meisterstück (the trajectory) as growth: concentric rings a week each, an ink mountain landscape with a red sun over the goal, a faceted range with houses at its foot. The part still to come stays unpainted.
+
 ### 0.21
 - Fixed: adding a session now always adds one. Before, the plan often moved the day's other session into the new slot, so nothing seemed to change.
 - "+ Add" under every day (today and later): let the plan pick, or choose a class (yoga, pilates, mobility, spin, HIIT, bootcamp, body pump, boxing, dance) or sport (swim, row, walk, hike, climbing, tennis, padel, football, ski, skating, other), with its duration.

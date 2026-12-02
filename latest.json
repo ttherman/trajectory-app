@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.21",
-  "apk": "apk/trajectory-22.apk",
-  "notes": "Adding a session works again. Add classes and sports (yoga, spin, swim, tennis …) with their duration; the plan works around them."
+  "versionCode": 23,
+  "versionName": "0.22",
+  "apk": "apk/trajectory-23.apk",
+  "notes": "Atelier: Blatt, Tafel and Meisterstück each have their own form now: a week as a score, a month as a woven calendar, the trajectory as growth."
 }
