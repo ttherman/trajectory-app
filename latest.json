@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.22",
-  "apk": "apk/trajectory-23.apk",
-  "notes": "Atelier: Blatt, Tafel and Meisterstück each have their own form now: a week as a score, a month as a woven calendar, the trajectory as growth."
+  "versionCode": 24,
+  "versionName": "0.23",
+  "apk": "apk/trajectory-24.apk",
+  "notes": "Your data: backup and restore as a file (with your recorded tracks), automatic backup to a folder, and workouts imported from FIT, GPX and TCX files or a watched folder (e.g. Gadgetbridge)."
 }

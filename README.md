@@ -7,6 +7,14 @@ No training data or source code lives here.
 
 ## Changelog
 
+### 0.23
+- Settings → Your data:
+  - Save backup: one ZIP file with all your data and recorded tracks. Restore backup reads it back (and the older JSON backups too).
+  - Automatic backup, daily or weekly, to a folder you choose; the last eight are kept.
+  - Import workouts from FIT, GPX or TCX files. Each one matches the planned session of that day (or your own class or sport), completes a session you logged by hand with heart rate and route, or is added; duplicates are skipped.
+  - Watch a folder: new workout files there come in by themselves. With Gadgetbridge: Settings → Automations → Auto FIT export, to that folder.
+- Imported workouts aren't uploaded to Strava again.
+
 ### 0.22
 - Atelier: each of the four works has its own form, in every style.
   - Studie (a session): the session's own gestures, as before.
